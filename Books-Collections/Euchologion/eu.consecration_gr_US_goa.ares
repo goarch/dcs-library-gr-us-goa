@@ -212,13 +212,6 @@ euCA.Ode5T.melody = he.h.m4_gr_redirects_goarch.heHE.SyKyrieMouFos.name
 euCA.Ode5T.incipit = "Σὲ ὅπλον…"
 euCA.Ode5T.text = "Σὲ ὅπλον ἀῤῥαγὲς κατ’ ἐχθρῶν προβαλλόμεθα· σὲ ἄγκυραν καὶ ἐλπίδα τῆς ἡμῶν σωτηρίας, Θεόνυμφε, κεκτήμεθα."
 
-euMA.Kontakion.mode = me.m09.d13_gr_redirects_goarch.meMA.Kontakion1.mode
-euMA.Kontakion.melody = me.m09.d13_gr_redirects_goarch.meMA.Kontakion1.melody
-euMA.Kontakion.incipit = me.m09.d13_gr_redirects_goarch.meMA.Kontakion1.incipit
-euMA.Kontakion.text = me.m09.d13_gr_redirects_goarch.meMA.Kontakion1.text
-
-euMA.Oikos.text = me.m09.d13_gr_redirects_goarch.meMA.Oikos1.text
-
 euCA.Ode61.ode = miscellanea_gr_redirects_goarch.misc.Ode6
 euCA.Ode61.mode = miscellanea_gr_redirects_goarch.misc.Mode4
 euCA.Ode61.greekmelody = he.h.m4_gr_redirects_goarch.heHE.ThysoSoiMetaFonis.greekname
@@ -243,6 +236,13 @@ euCA.Ode6T.mode = miscellanea_gr_redirects_goarch.misc.Mode4
 euCA.Ode6T.melody = he.h.m4_gr_redirects_goarch.heHE.ThysoSoiMetaFonis.name
 euCA.Ode6T.incipit = "Ὢ θαῦμα…"
 euCA.Ode6T.text = "Ὢ θαῦμα, τῶν ἁπάντων θαυμάτων καινότερον! ὅτι Παρθένος, ἐν μήτρᾳ τὸν τὰ σύμπαντα περιέποντα, ἀπειράνδρως συλλαβοῦσα, οὐκ ἐστενοχώρησεν."
+
+euMA.Kontakion.mode = me.m09.d13_gr_redirects_goarch.meMA.Kontakion1.mode
+euMA.Kontakion.melody = me.m09.d13_gr_redirects_goarch.meMA.Kontakion1.melody
+euMA.Kontakion.incipit = me.m09.d13_gr_redirects_goarch.meMA.Kontakion1.incipit
+euMA.Kontakion.text = me.m09.d13_gr_redirects_goarch.meMA.Kontakion1.text
+
+euMA.Oikos.text = me.m09.d13_gr_redirects_goarch.meMA.Oikos1.text
 
 euCA.Ode71.ode = miscellanea_gr_redirects_goarch.misc.Ode7
 euCA.Ode71.mode = miscellanea_gr_redirects_goarch.misc.Mode4
